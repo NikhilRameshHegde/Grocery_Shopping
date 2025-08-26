@@ -1,0 +1,234 @@
+/* --- CSS Variables for Easy Customization --- */
+:root {
+    --primary-color: #4A90E2; /* A nice, friendly blue */
+    --primary-hover-color: #357ABD;
+    --background-color: #f7f9fc;
+    --container-background: #ffffff;
+    --text-color: #333333;
+    --subtle-text-color: #888888;
+    --border-color: #e0e0e0;
+    --shadow-color: rgba(0, 0, 0, 0.08);
+    --danger-color: #e74c3c;
+    --danger-hover-color: #c0392b;
+}
+
+/* --- General Styles & Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    padding: 20px;
+}
+
+/* --- Main Container --- */
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: var(--container-background);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px var(--shadow-color);
+}
+
+h1 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+/* --- User Selection Dropdown --- */
+.user-selection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+.user-selection label {
+    font-size: 1rem;
+    color: var(--subtle-text-color);
+}
+
+#user {
+    font-family: 'Poppins', sans-serif;
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--container-background);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* --- Add Item Form --- */
+.add-item-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#grocery-item {
+    flex-grow: 1;
+    border: 1px solid var(--border-color);
+    padding: 12px 15px;
+    font-size: 1rem;
+    border-radius: 8px;
+    transition: box-shadow 0.2s;
+}
+
+#grocery-item:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.3);
+}
+
+#add-button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0 25px;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#add-button:hover {
+    background-color: var(--primary-hover-color);
+}
+
+/* --- Grocery List Styling --- */
+#grocery-list {
+    list-style: none;
+}
+
+#grocery-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: var(--background-color);
+    border-radius: 10px;
+    margin-bottom: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#grocery-list li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.item-details span:first-child {
+    font-weight: 500;
+}
+
+.item-details .added-by {
+    font-size: 0.85rem;
+    color: var(--subtle-text-color);
+    margin-top: 2px;
+}
+
+.delete-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.delete-button:hover {
+    background-color: #fbebeb;
+}
+
+/* --- **THIS PART IS UPDATED** --- */
+.delete-button svg {
+    width: 20px;
+    height: 20px;
+}
+
+.delete-button svg path {
+    stroke: var(--danger-color); /* Use stroke for outlined icons */
+    transition: stroke 0.2s;
+}
+
+.delete-button:hover svg path {
+    stroke: var(--danger-hover-color);
+}
+
+/* Add these new styles to your existing style.css file */
+/* You can add them at the end */
+
+/* --- Login Form Styles --- */
+#login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#login-form input {
+    border: 1px solid var(--border-color);
+    padding: 12px 15px;
+    font-size: 1rem;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+}
+
+#login-form button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#login-form button:hover {
+    background-color: var(--primary-hover-color);
+}
+
+#login-error {
+    color: var(--danger-color);
+    text-align: center;
+    min-height: 1.2em;
+}
+
+/* --- App Header Styles --- */
+.header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header-bar h1 {
+    margin-bottom: 0; /* Override default h1 margin */
+}
+
+#logout-button {
+    background: none;
+    border: 1px solid var(--border-color);
+    color: var(--subtle-text-color);
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+#logout-button:hover {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
